@@ -1,12 +1,6 @@
 # Python Programming Assignment 4 – B.Tech
 
-Functions, modules and packages. Each of the 50 exercises runs from the terminal with Python 3.9 or newer. No extra packages are required.
 
-```sh
-python Q01.py
-```
-
-The custom modules used by Q41, Q42, and Q49 belong next to the question files. Keep the entire `heatwatch_tools/` directory for Q50. Q47 draws new random values each run.
 
 | Question | File | Exercise |
 | --- | --- | --- |
